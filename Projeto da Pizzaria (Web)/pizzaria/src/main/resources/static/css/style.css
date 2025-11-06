@@ -1,0 +1,237 @@
+.lobster-two-regular {
+    font-family: "Lobster Two", sans-serif !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+}
+
+.lobster-two-bold {
+    font-family: "Lobster Two", sans-serif !important;
+    font-weight: 700 !important;
+    font-style: normal !important;
+}
+
+.lobster-two-regular-italic {
+    font-family: "Lobster Two", sans-serif !important;
+    font-weight: 400 !important;
+    font-style: italic !important;
+}
+
+.lobster-two-bold-italic {
+    font-family: "Lobster Two", sans-serif !important;
+    font-weight: 700 !important;
+    font-style: italic !important;
+}
+
+.login-btn-gradient {
+    background: linear-gradient(135deg, #FFE082, #FFCA28) !important;
+}
+
+.lisu-bosa-extralight {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 200 !important;
+    font-style: normal !important;
+}
+
+.lisu-bosa-light {
+    font-family: "Lisu Bosa", serif;
+    font-weight: 300;
+    font-style: normal !important;
+}
+
+.lisu-bosa-regular {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+}
+
+.lisu-bosa-medium {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 500 !important;
+    font-style: normal !important;
+}
+
+.lisu-bosa-semibold {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 600 !important;
+    font-style: normal !important;
+}
+
+.lisu-bosa-bold {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 700 !important;
+    font-style: normal !important;
+}
+
+.lisu-bosa-extrabold {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 800 !important;
+    font-style: normal !important;
+}
+
+.lisu-bosa-black {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 900 !important;
+    font-style: normal !important;
+}
+
+.lisu-bosa-extralight-italic {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 200 !important;
+    font-style: italic !important;
+}
+
+.lisu-bosa-light-italic {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 300 !important;
+    font-style: italic;
+}
+
+.lisu-bosa-regular-italic {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 400 !important;
+    font-style: italic !important;
+}
+
+.lisu-bosa-medium-italic {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 500 !important;
+    font-style: italic !important;
+}
+
+.lisu-bosa-semibold-italic {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 600 !important;
+    font-style: italic !important;
+}
+
+.lisu-bosa-bold-italic {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 700 !important;
+    font-style: italic !important;
+}
+
+.lisu-bosa-extrabold-italic {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 800 !important;
+    font-style: italic !important;
+}
+
+.lisu-bosa-black-italic {
+    font-family: "Lisu Bosa", serif !important;
+    font-weight: 900 !important;
+    font-style: italic !important;
+}
+
+.box-gradient {
+    background: linear-gradient(135deg, #FFD54F, #FF9800) !important;
+}
+
+.container-size-login {
+    height: 695px !important;
+    width: 516px !important;
+}
+
+.container-size-usuario {
+    height: 695px !important;
+    width: 516px !important;
+}
+
+.container-size-pedido {
+    height: 695px !important;
+    width: 444px !important;
+}
+
+.btn-login-size {
+    width: 220px !important;
+}
+
+.btn-login-spacing {
+    margin-top: 50% !important;
+}
+
+.link-password {
+    margin-top: 105% !important;
+}
+
+body {
+    background-image: url(../imagens/Muspelheim.jpg) !important;
+    background-repeat: no-repeat !important;
+    background-size: cover !important;
+    background-position: center !important;
+    overflow-y: hidden !important;
+    height: 100vh !important;
+}
+
+.btn-cadastrar-spacing {
+    margin-top: 50% !important;
+}
+
+.container-image-size {
+    height: 124px !important;
+    width: 149px !important;
+}
+
+input::placeholder {
+    color: black !important;
+    opacity: 1 !important;
+}
+
+.img-nuvem-position {
+    margin-top: 22% !important;
+    margin-left: 30% !important;
+}
+
+.upload-text-size {
+    font-size: 11px !important;
+}
+
+.text-upload-position {
+    padding-top: 32% !important;
+    padding-left: 23% !important;
+}
+
+.pedido-container-size {
+    height: 665px !important;
+    width: 1016px !important;
+}
+
+.pacifico-regular {
+    font-family: "Pacifico", cursive !important;
+    font-weight: 400 !important;
+    font-style: normal !important;
+}
+
+.sinal-plus-size {
+    max-width: 15% !important;
+}
+
+.btn-novo-pedido-position {
+    margin-top: 11.6% !important;
+    margin-right: 4.5% !important;
+}
+
+.dropdown-filtro {
+    margin-top: 2% !important;
+}
+
+.data-spacing {
+    margin-top: 9.4% !important;
+}
+
+.container-image-position {
+    margin-top: -8% !important;
+}
+
+.container-tabela-size {
+    height: 500 !important;
+    width: 500 !important;
+}
+
+.container-tabela-padding {
+    margin-top: 6.5% !important;
+    padding-bottom: 36% !important;
+}
+
+.margin-negative {
+    margin-top: -20% !important;
+}

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <!--Bootstrap-->
+        <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" th:href="@{/bootstrap/css/bootstrap.min.css}">
+
+        <!--Google Fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+
+        <!--CSS-->
+        <link rel="stylesheet" href="style.css" th:href="@{/css/style.css}">
+
+        <title>Pedidos</title>
+    </head>
+    <body>
+        <div class="container mt-3 px-5 position-absolute top-0 start-50 translate-middle-x box-gradient pedido-container-size rounded-4 container-login">
+
+            <header class="pt-3">
+                <h1 class="pacifico-regular text-center ps-2" style="font-size:44px;">PEDIDOS</h1>
+            </header>
+
+            <section class="mt-3">
+                <div class="row g-3 align-items-end">
+                    <div class="col-12 col-md-4">
+                        <label for="BuscaPedido" class="form-label mb-0">Buscar pedido:</label>
+                        <input id="BuscaPedido" name="buscaPedido" type="text" class="form-control" placeholder="Nome">
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <label for="dropdownFiltros" class="form-label mb-0">Filtros:</label>
+                        <div class="dropdown">
+                            <button id="dropdownFiltros" class="btn dropdown-toggle form-control text-start bg-white border" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                Nenhum
+                            </button>
+                            <ul class="dropdown-menu" aria-labelledby="dropdownFiltros">
+                                <li><button class="dropdown-item" type="button">Pizzaiolo</button></li>
+                                <li><button class="dropdown-item" type="button">Gerente</button></li>
+                                <li><button class="dropdown-item" type="button">Maître</button></li>
+                                <li><button class="dropdown-item" type="button">Bartender</button></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <label for="Data" class="form-label">DATA:</label>
+                        <input id="Data" name="data" class="form-control border-0 rounded-1 ps-4" type="date">
+                    </div>
+                </div>
+                <div class="d-flex justify-content-end mt-4">
+                    <button type="button" class="btn fs-5 rounded-4 py-2 login-btn-gradient lisu-bosa-bold d-flex align-items-center gap-2">
+                        NOVO PEDIDO
+                        <img class="sinal-plus-size mb-1" src="imagens/imgSinalMais.png" alt="Adicionar novo pedido" width="20" height="20">
+                    </button>
+                </div>
+                <div class="position-absolute end-0 container-image-position">
+                    <div class="container px-5 py-5 me-5 container-image-size rounded-2 border border-3 border-warning" style="background-color:#FFF8E1;"></div>
+                </div>
+                <div class="mt-4">
+                    <div class="container container-tabela-padding me-5 container-tabela-size rounded-2 border border-1 border-black bg-white">
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!--Scripts-->
+        <script src="bootstrap/js/bootstrap.bundle.min.js" th:src="@{/bootstrap/js/bootstrap.bundle.min.js}"></script>
+        <script src="jQuery/jquery.js" th:src="@{/jQuery/jquery.js}"></script>
+        <script src="jQuery/jquery.mask.min.js" th:src="@{/jQuery/jquery.mask.min.js}"></script>
+        <script src="js.js" th:src="@{/js.js}"></script>
+    </body>
+</html>

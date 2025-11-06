@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <!--Bootstrap-->
+        <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css" th:href="@{/bootstrap/css/bootstrap.min.css}">
+
+        <!--Google Fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lisu+Bosa:wght@200;400;700;900&family=Lobster+Two:wght@400;700&display=swap" rel="stylesheet">
+
+        <!--CSS -->
+        <link rel="stylesheet" href="style.css" th:href="@{/css/style.css}">
+
+        <title>Login</title>
+    </head>
+    <body onload="carregaPagina && carregaPagina()">
+        <div class="container px-5 pb-5 position-absolute top-0 start-0 box-gradient container-size-login">
+            <div class="pt-3 pb-5">
+                <h1 class="lobster-two-regular text-center" style="font-size:56px;">Login</h1>
+            </div>
+            <form id="loginForm" class="mt-5 mx-5 w-75" onsubmit="validacao && validacao(event)">
+                <div class="mb-4">
+                    <label for="Email" class="form-label mb-0">Email:</label>
+                    <input id="Email" name="Email" type="email" class="form-control" placeholder="email@exemplo.com" autocomplete="username">
+                </div>
+                <div class="mb-2">
+                    <label for="Senha" class="form-label mb-0">Senha:</label>
+                    <input id="Senha" name="Senha" type="password" class="form-control" placeholder="Senha" autocomplete="current-password">
+                </div>
+                <div class="form-check ms-1 mt-1">
+                    <input id="radioLembrarLogin" class="form-check-input" type="checkbox" name="lembrar">
+                    <label class="form-check-label" for="radioLembrarLogin">Lembrar meu login</label>
+                </div>
+                <div class="mt-2">
+                    <span id="loginInvalido" class="text-danger ms-1 d-none" aria-live="polite">Login Inválido</span>
+                </div>
+                <div class="ms-5 my-3">
+                    <p class="link-password mb-0">
+                        <a href="#" th:href="@{/recuperar-senha}">Esqueceu a senha?</a>
+                    </p>
+                </div>
+                <div class="position-absolute start-50 translate-middle-x bottom-0 mb-4">
+                    <button id="btnLogin" type="submit" class="btn fs-5 rounded-pill py-2 login-btn-gradient lisu-bosa-bold btn-login-size">
+                        LOGIN
+                    </button>
+                </div>
+            </form>
+        </div>
+        <div class="position-absolute top-0 start-50 translate-middle-x col-md-6 col-sm-6" style="margin-top:-6%; margin-left:-30px;">
+            <img src="imagens/Logotipo.png" class="img-fluid w-75 h-75" alt="Logotipo">
+        </div>
+
+        <!--Scripts-->
+        <script src="bootstrap/js/bootstrap.bundle.min.js" th:src="@{/bootstrap/js/bootstrap.bundle.min.js}"></script>
+        <script src="jQuery/jquery.js" th:src="@{/jQuery/jquery.js}"></script>
+        <script src="jQuery/jquery.mask.min.js" th:src="@{/jQuery/jquery.mask.min.js}"></script>
+        <script src="js.js" th:src="@{/js.js}"></script>
+    </body>
+</html>

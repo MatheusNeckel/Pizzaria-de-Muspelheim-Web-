@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <!--Bootstrap-->
+        <link rel="stylesheet" th:href="@{/bootstrap/css/bootstrap.min.css}">
+        <!--CSS-->
+        <link rel="stylesheet" th:href="@{/css/style.css}">
+        <link rel="stylesheet" th:if="${css}" th:href="@{'/css/' + ${css} + '.css'}">
+
+        <!--Google Fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lisu+Bosa:wght@200;400;700;900&family=Lobster+Two:wght@400;700&display=swap" rel="stylesheet">
+
+        <title>Cadastrar Usuário</title>
+    </head>
+    <body>
+        <div class="container px-5 pb-5 position-absolute top-50 start-50 translate-middle box-gradient container-size-usuario">
+            <div class="pt-3 pb-5">
+                <h1 class="lobster-two-regular text-center" style="font-size:56px;">Cadastrar Usuário</h1>
+            </div>
+
+            <div class="mt-4 mx-5 w-75">
+                <div class="mb-4">
+                    <label for="NomeUsuario" class="form-label mb-0">Nome de Usuário</label>
+                    <input id="NomeUsuario" type="text" class="form-control" name="NomeUsuario" placeholder="Nome" autocomplete="off">
+                </div>
+
+                <div class="mb-4">
+                    <label for="Email" class="form-label mb-0">Email</label>
+                    <input id="Email" type="email" class="form-control" name="Email" placeholder="Email" autocomplete="off">
+                </div>
+
+                <div class="mb-4">
+                    <label for="Senha" class="form-label mb-0">Senha</label>
+                    <input id="Senha" type="password" class="form-control" name="Senha" placeholder="Senha" autocomplete="new-password">
+                </div>
+
+                <div class="dropdown mt-4">
+                    <label class="form-label mb-0" for="dropdownMenuButton">Escolha o tipo de usuário:</label>
+                    <button class="btn dropdown-toggle form-control text-start" style="background-color:white;"
+                            type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+                        Nenhum
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                        <li><button class="dropdown-item" type="button">Pizzaiolo</button></li>
+                        <li><button class="dropdown-item" type="button">Gerente</button></li>
+                        <li><button class="dropdown-item" type="button">Maître</button></li>
+                        <li><button class="dropdown-item" type="button">Bartender</button></li>
+                    </ul>
+                </div>
+
+                <div class="position-absolute top-50 start-50 translate-middle btn-cadastrar-spacing">
+                    <button id="btnCadastrar" type="submit"
+                            class="btn fs-5 rounded-pill py-2 login-btn-gradient lisu-bosa-bold btn-login-size">
+                        CADASTRAR
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!--Scripts-->
+        <script th:src="@{/bootstrap/js/bootstrap.bundle.min.js}"></script>
+        <script th:src="@{/jQuery/jquery.js}"></script>
+        <script th:src="@{/jQuery/jquery.mask.min.js}"></script>
+        <script th:src="@{/js.js}"></script>
+    </body>
+</html>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+        <!--Bootstrap-->
+        <link rel="stylesheet" th:href="@{/bootstrap/css/bootstrap.min.css}" href="bootstrap/css/bootstrap.min.css">
+
+        <!--Google Fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Lisu+Bosa:wght@200;400;700;900&family=Lobster+Two:wght@400;700&display=swap" rel="stylesheet">
+
+        <!--CSS-->
+        <link rel="stylesheet" th:href="@{/css/style.css}" href="style.css">
+
+        <title>Cadastrar Pedido</title>
+    </head>
+    <body>
+        <div class="container px-5 pb-5 position-absolute top-0 end-0 box-gradient container-size-pedido">
+            <div class="pt-3 pb-5">
+                <h1 class="lobster-two-regular text-center ps-2" style="font-size:44px;">Cadastrar Pedido</h1>
+            </div>
+            <div class="position-absolute start-0 ms-4 w-75" style="margin-top:-19%;">
+                <div class="container px-5 py-5 ms-5 mt-5 container-image-size rounded-2 border border-3 border-warning" style="background-color:#FFF8E1;">
+                    <div class="position-absolute top-0 start-0 img-nuvem-position">
+                        <img src="imagens/imgNuvemUpload.png" class="img-fluid w-50 h-50 mx-2" alt="Ícone de upload">
+                    </div>
+                    <div class="fs-6 text-nowrap position-absolute top-0 start-0 text-upload-position">
+                        <span class="upload-text-size fw-semibold">Upload de Imagem</span>
+                    </div>
+                </div>
+                <div class="ms-5 mt-4 mb-3">
+                    <label for="DescricaoProduto" class="form-label mb-0">DESCRIÇÃO DO PRODUTO:</label>
+                    <textarea class="form-control ps-5 pt-5 pb-4" id="DescricaoProduto" name="descricaoProduto" rows="3" placeholder="Detalhe o pedido"></textarea>
+                </div>
+                <div class="ms-5">
+                    <label for="Data" class="form-label">Data:</label>
+                    <input id="Data" class="border-0 rounded-1 ps-4" type="date" name="data">
+                </div>
+                <div class="dropdown mt-4 ms-5">
+                    <label class="form-label mb-1" for="dropdownMenuButton">Tipo de Pagamento:</label>
+                    <button class="btn dropdown-toggle form-control text-center bg-white" type="button" id="dropdownMenuButton" data-bs-toggle="dropdown" aria-expanded="false">
+                        Selecionar
+                    </button>
+                    <ul class="dropdown-menu" aria-labelledby="dropdownMenuButton">
+                        <li><button class="dropdown-item" type="button">Dinheiro</button></li>
+                        <li><button class="dropdown-item" type="button">Cartão de Débito</button></li>
+                        <li><button class="dropdown-item" type="button">Cartão de Crédito</button></li>
+                        <li><button class="dropdown-item" type="button">PIX</button></li>
+                    </ul>
+                </div>
+                <div class="mt-5 ms-5">
+                    <label for="Preco" class="form-label fw-semibold">PREÇO:</label>
+                    <input id="Preco" class="text-center border-0 rounded-2" type="number" step="0.01" min="0.01" name="preco" placeholder="R$ 0,00" inputmode="decimal">
+                </div>
+            </div>
+            <div class="position-absolute bottom-0 start-50 translate-middle btn-login-spacing">
+                <button type="submit" class="btn fs-5 rounded-pill py-2 login-btn-gradient lisu-bosa-bold btn-login-size">
+                    CADASTRAR
+                </button>
+            </div>
+        </div>
+        <div class="position-absolute top-0 start-50 translate-middle-x col-md-6 col-sm-6"
+             style="margin-top:-6%; margin-left:-90px;">
+            <img src="imagens/Logotipo.png" class="img-fluid w-75 h-75" alt="Logotipo">
+        </div>
+
+        <!--Scripts-->
+        <script th:src="@{/bootstrap/js/bootstrap.bundle.min.js}" src="bootstrap/js/bootstrap.bundle.min.js"></script>
+        <script th:src="@{/jQuery/jquery.js}" src="jQuery/jquery.js"></script>
+        <script th:src="@{/jQuery/jquery.mask.min.js}" src="jQuery/jquery.mask.min.js"></script>
+        <script th:src="@{/js.js}" src="js.js"></script>
+    </body>
+</html>
